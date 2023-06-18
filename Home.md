@@ -89,6 +89,7 @@ Project background resources<br>
 [Company timeline](https://www.lomaricatv.com/GOT.pdf)<br>
 [GV before high tech](https://www.lomaricatv.com/GV%20before%20high%20tech.html)<br>
 [What Came Before Grass Valley (Company)](https://www.lomaricatv.com/what%20came%20before.html)<br>
+[Videos introducing the story](https://www.lomaricatv.com/video.html)
 [Why this book?](https://www.lomaricatv.com/why.html)
 
 
