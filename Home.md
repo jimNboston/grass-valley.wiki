@@ -54,6 +54,14 @@ The project has landed here to see if anyone else is interested in pushing it fo
 * ? (*) What story was concocted to get Hare to NAB 84
 * ? (*) Still fuzzy on the Fjeldstad timeline and her driving Castles out time frame
 ### Ch 13 - Chain of Succession
+* ? (*) Thorsteinson was brought back by Francisco to specifically sell GV
+* ? (*) Did Belden initiate the buying of GV, or did Miranda? Did GV know what was going to happen? Was this something Thorsteinson had a hand in? Golob?
+* ? (*) Who was Straph, was he on his way out At the time of the merger
+* ? (*) Who bought up the UK, Belden, Miranda, or GV
+* ? (*) Thorsteinson step down from Quantel because of cancer
+* ? (*) What acquisition brought this into the Kuala Lumpur, Malaysia operation into the fold
+* ? (*) How, why, and when did the BTS operation fold
+* ? (*) What alternate universe and circumstances could have kept GV in GV during: Tek, Thomson, Belden reigns
 ### Ch 14 - Not Even Belden Could Make it Work
 ### Ch 15 - The Fairchild Effect
 ### Ch 16 - Why Grass Valley is no longer in Grass Valley
