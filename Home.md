@@ -66,11 +66,11 @@ The project has landed here to see if anyone else is interested in pushing it fo
 * <b><u> ? (*) The Black Dragon sale<br>
 Single line item here, because otherwise what is not understood in this chapter would equal a chapter on its own!</u></b>
 ### Ch 15 - The Fairchild Effect
-* Not sure what to do with this chapter - Open for suggestions (actually open for suggestions on everything!)
-* ? (*) Maximize or minimize<br>
+* Not sure what to do with this chapter - Open for suggestions (actually open for suggestions on everything!)<br>
+? (*) Maximize or minimize<br>
 Initially it appears the Atari, Telestream and AJA stories should be told (little first hand info on AJA)<br>
 The rest honorable mentions<br>
-If there is interest in other players, please read through the chapter and answer/comment
+If there is interest in other players, please read through the chapter and answer/comment on ?s
 ### Ch 16 - Why Grass Valley is no longer in Grass Valley
 ### Ch 17 - The Future
 
