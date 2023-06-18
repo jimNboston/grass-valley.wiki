@@ -50,6 +50,9 @@ The project has landed here to see if anyone else is interested in pushing it fo
 * ? (*) NVISION, Nashville, Audio router/machine control router saga
 * ? (*) Thorsteinson, GV, buy SD we'll give you HD if needed, and offer to buy NVISION saga, plus Gooding inquiry
 ### Ch 12 - Games of Thrones
+* ? (*) Friedley, Wright, Mayfield interaction, plus Mayfields trajectory up thru GV and out
+* ? (*) What story was concocted to get Hare to NAB 84
+* ? (*) Still fuzzy on the Fjeldstad timeline and her driving Castles out time frame
 ### Ch 13 - Chain of Succession
 ### Ch 14 - Not Even Belden Could Make it Work
 ### Ch 15 - The Fairchild Effect
