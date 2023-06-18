@@ -47,6 +47,8 @@ The project has landed here to see if anyone else is interested in pushing it fo
 ### Ch 11 - Pulling the company down
 * ? (*) When did switchers start having built in still stores and DVEs
 * ? (*) Was the 1200 the last stand along DVE
+* ? (*) NVISION, Nashville, Audio router/machine control router saga
+* ? (*) Thorsteinson, GV, buy SD we'll give you HD if needed, and offer to buy NVISION saga, plus Gooding inquiry
 ### Ch 12 - Games of Thrones
 ### Ch 13 - Chain of Succession
 ### Ch 14 - Not Even Belden Could Make it Work
