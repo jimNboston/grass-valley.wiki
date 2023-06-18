@@ -43,7 +43,10 @@ The project has landed here to see if anyone else is interested in pushing it fo
 * ? (*) History of the GVG router matrix, was it first produced by Tek or GV
 * ? (*) Story behind the 7000 - from analog to HD
 ### Ch 10 - Creating a powerful competitor
+* ? (*) Looking for more interaction between Sony and GV - how much did Sony shape GV
 ### Ch 11 - Pulling the company down
+* ? (*) When did switchers start having built in still stores and DVEs
+* ? (*) Was the 1200 the last stand along DVE
 ### Ch 12 - Games of Thrones
 ### Ch 13 - Chain of Succession
 ### Ch 14 - Not Even Belden Could Make it Work
