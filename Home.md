@@ -64,8 +64,13 @@ The project has landed here to see if anyone else is interested in pushing it fo
 * ? (*) What alternate universe and circumstances could have kept GV in GV during: Tek, Thomson, Belden reigns
 ### Ch 14 - Not Even Belden Could Make it Work
 * <b><u> ? (*) The Black Dragon sale<br>
-Single line item here, because otherwise what is not understood in this chapter would equal a chapter!</u></b>
+Single line item here, because otherwise what is not understood in this chapter would equal a chapter on its own!</u></b>
 ### Ch 15 - The Fairchild Effect
+* Not sure what to do with this chapter - Open for suggestions (actually open for suggestions on everything!)
+* ? (*) Maximize or minimize<br>
+Initially it appears the Atari, Telestream and AJA stories should be told (little first hand info on AJA)<br>
+The rest honorable mentions<br>
+If there is interest in other players, please read through the chapter and answer/comment
 ### Ch 16 - Why Grass Valley is no longer in Grass Valley
 ### Ch 17 - The Future
 
