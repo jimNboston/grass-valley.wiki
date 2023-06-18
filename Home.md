@@ -1,16 +1,5 @@
 This is the grass-valley wiki page!
 
-# FAQ
-Anywhere you she a string of "*" that's a question<br>
-Project background resources<br>
-[Additional story background info](https://www.lomaricatv.com/background.html)<br>
-[Grass Valley Company Genealogy](https://www.lomaricatv.com/genealogy.html)<br>
-[GV Offspring](https://www.lomaricatv.com/offspring.JPG)<br>
-[Company timeline](https://www.lomaricatv.com/GOT.pdf)<br>
-[GV before high tech](https://www.lomaricatv.com/GV%20before%20high%20tech.html)<br>
-[What Came Before Grass Valley (Company)](https://www.lomaricatv.com/what%20came%20before.html)<br>
-[Why this book?](https://www.lomaricatv.com/why.html)
-
 # Project Status
 ## General:
 ### Its about as far as I can push it on my own without additional collaboration
@@ -41,6 +30,17 @@ The project has landed here to see if anyone else is interested in pushing it fo
 ### Ch 15 - The Fairchild Effect
 ### Ch 16 - Why Grass Valley is no longer in Grass Valley
 ### Ch 17 - The Future
+
+# FAQ
+Anywhere you she a string of "*" that's a question<br>
+Project background resources<br>
+[Additional story background info](https://www.lomaricatv.com/background.html)<br>
+[Grass Valley Company Genealogy](https://www.lomaricatv.com/genealogy.html)<br>
+[GV Offspring](https://www.lomaricatv.com/offspring.JPG)<br>
+[Company timeline](https://www.lomaricatv.com/GOT.pdf)<br>
+[GV before high tech](https://www.lomaricatv.com/GV%20before%20high%20tech.html)<br>
+[What Came Before Grass Valley (Company)](https://www.lomaricatv.com/what%20came%20before.html)<br>
+[Why this book?](https://www.lomaricatv.com/why.html)
 
 
 
