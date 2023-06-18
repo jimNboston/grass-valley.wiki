@@ -14,14 +14,34 @@ The project has landed here to see if anyone else is interested in pushing it fo
 
 ## Chapters Status
 ### Ch 01 - If it weren't for the gold!
+* More of a prolog at the moment
 ### Ch 02 - It took a particular miner
-### Ch 03 - Getting _high tech_ to Grass Valley
+### Ch 03 - Getting high tech to Grass Valley
 ### Ch 04 - Doc Hare
 ### Ch 05 - The Group
 ### Ch 06 - Tektronix
 ### Ch 07 - Under new stewardship
+* ? (*) about ancient history regarding Ward, Long, and Hare
+* ? (*) about the center of gravity in the company in the early 80s
 ### Ch 08 - Starting to lose their grip on the place
 ### Ch 09 - Analog by Nature
+* ? (*) how was the random re-entry requirement solved
+* ? (*) What was the 300 white glitch problem
+* ? (*) Friedley, Patton, Graham, 300, and NAB - what happened
+* ? (*) What was the Oatmeal Palace
+* ? (*) Who designed and got the 300 working?
+* ? (*) When did it reach 1600 functionality?
+* ? (*) When did it become the advertised 300?
+* ? (*) Group sales force did not want to sell MPD. What was the fix
+* ? (*) Wavelink fiber 80 Olympics - what exactly was it used for
+* ? (*) Mountano left when
+* ? (*) How does Dave Hershberger fit into Wavelink, and anything else grass for that matter
+* ?(*) Modular ASIC verses FPGA use
+* ? (*) LP communications, Wavelink, Tektronix episode, Friedley, Wright what happened. When
+* ? (*) How and when did Wavelink fade away
+* ? (*) Router standardization, Horizon, 440, NASA (what was the matrix size at 22 racks
+* ? (*) History of the GVG router matrix, was it first produced by Tek or GV
+* ? (*) Story behind the 7000 - from analog to HD
 ### Ch 10 - Creating a powerful competitor
 ### Ch 11 - Pulling the company down
 ### Ch 12 - Games of Thrones
