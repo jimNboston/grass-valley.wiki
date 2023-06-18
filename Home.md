@@ -6,7 +6,7 @@ This is the grass-valley wiki page!
 The traditional publishing route has not panned out.<br>
 Nor has there been much interest via the crowd sourcing route.<br>
 The project has landed here to see if anyone else is interested in pushing it forward via:<br>
-* Writ1ing
+* Writing
 * Fact checking
 * Editing
 * Developmental or story arc higher level editing
