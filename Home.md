@@ -75,6 +75,10 @@ If there is interest in other players, please read through the chapter and answe
 * ? (*) Need all the SAAS statements verified!!!!!
 * ? (*) <b><u>Need TD input!!!!!</u></b>
 ### Ch 17 - The Future
+* ? (*) If Grass Valley is one of the five premier video centers - what are the other four
+* ? (*) What is 1080P HDR and where is additional color/gamma space put? Is the bitrate upped some?
+
+
 
 # FAQ
 Anywhere you she a string of "*" that's a question<br>
