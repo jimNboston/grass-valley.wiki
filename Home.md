@@ -72,6 +72,8 @@ Initially it appears the Atari, Telestream and AJA stories should be told (littl
 The rest honorable mentions<br>
 If there is interest in other players, please read through the chapter and answer/comment on ?s
 ### Ch 16 - Why Grass Valley is no longer in Grass Valley
+* ? (*) Need all the SAAS statements verified!!!!!
+* ? (*) <b><u>Need TD input!!!!!</u></b>
 ### Ch 17 - The Future
 
 # FAQ
