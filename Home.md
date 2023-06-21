@@ -12,6 +12,11 @@ The project has landed here to see if anyone else is interested in pushing it fo
 * Developmental or story arc higher level editing
 * Other that I haven't thought of
 
+You are feel to used any of the work under the [Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) license<br>
+![image](https://github.com/jimNboston/grass-valley/assets/25287787/61bc25d9-25eb-45e3-94f5-844908b54cd4)
+
+
+
 ## Chapters Status
 ### Ch 01 - If it weren't for the gold!
 * More of a prolog at the moment
